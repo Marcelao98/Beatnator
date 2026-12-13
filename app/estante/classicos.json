@@ -1,0 +1,242 @@
+[
+ {
+  "id": "bach-preludio-do",
+  "titulo": "Prelúdio em Dó (Cravo Bem Temperado I)",
+  "autor": "Johann Sebastian Bach",
+  "nivel": "médio",
+  "midi": "https://www.mutopiaproject.org/ftp/BachJS/BWV846/wtk1-prelude1/wtk1-prelude1.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=5",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Das Wohltemperierte Clavier I, Praeludium I BWV 846"
+ },
+ {
+  "id": "bach-minueto-sol",
+  "titulo": "Minueto em Sol (caderno de Anna Magdalena)",
+  "autor": "Christian Petzold",
+  "nivel": "fácil",
+  "midi": "https://www.mutopiaproject.org/ftp/BachJS/BWVAnh114/anna-magdalena-04/anna-magdalena-04.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=75",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Menuet BWV Anh. 114"
+ },
+ {
+  "id": "bach-minueto-sol-menor",
+  "titulo": "Minueto em Sol menor (caderno de Anna Magdalena)",
+  "autor": "Christian Petzold",
+  "nivel": "fácil",
+  "midi": "https://www.mutopiaproject.org/ftp/BachJS/BWVAnh115/anna-magdalena-05/anna-magdalena-05.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=76",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Menuet BWV Anh. 115"
+ },
+ {
+  "id": "bach-invencao-8",
+  "titulo": "Invenção nº 8 em Fá",
+  "autor": "Johann Sebastian Bach",
+  "nivel": "médio",
+  "midi": "https://www.mutopiaproject.org/ftp/BachJS/BWV779/bach-invention-08/bach-invention-08.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=61",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Invention 8 BWV 779"
+ },
+ {
+  "id": "bach-invencao-13",
+  "titulo": "Invenção nº 13 em Lá menor",
+  "autor": "Johann Sebastian Bach",
+  "nivel": "médio",
+  "midi": "https://www.mutopiaproject.org/ftp/BachJS/BWV784/bach-invention-13/bach-invention-13.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=59",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Invention 13 BWV 784"
+ },
+ {
+  "id": "beethoven-fur-elise",
+  "titulo": "Für Elise (inteira)",
+  "autor": "Ludwig van Beethoven",
+  "nivel": "médio",
+  "midi": "https://www.mutopiaproject.org/ftp/BeethovenLv/WoO59/fur_Elise_WoO59/fur_Elise_WoO59.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Für Elise WoO 59"
+ },
+ {
+  "id": "beethoven-patetica-adagio",
+  "titulo": "Sonata Patética: Adagio cantabile",
+  "autor": "Ludwig van Beethoven",
+  "nivel": "difícil",
+  "midi": "https://www.mutopiaproject.org/ftp/BeethovenLv/O13/pathetique-2/pathetique-2.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=295",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Sonata No. 8 “Pathétique” (2nd Movement: Adagio cantabile) Op. 13"
+ },
+ {
+  "id": "mozart-marcha-turca",
+  "titulo": "Marcha Turca (Rondo alla Turca)",
+  "autor": "Wolfgang Amadeus Mozart",
+  "nivel": "difícil",
+  "midi": "https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_3_RondoAllaTurca/KV331_3_RondoAllaTurca.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=108",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Sonate Opus KV 331 - Rondo Alla Turca KV 331"
+ },
+ {
+  "id": "chopin-preludio-7",
+  "titulo": "Prelúdio op. 28 nº 7",
+  "autor": "Frédéric Chopin",
+  "nivel": "fácil",
+  "midi": "https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-7/Chop-28-7.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=470",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Prelude: Op. 28, No. 7 Op. 28"
+ },
+ {
+  "id": "chopin-preludio-4",
+  "titulo": "Prelúdio op. 28 nº 4 em Mi menor",
+  "autor": "Frédéric Chopin",
+  "nivel": "médio",
+  "midi": "https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-4/Chop-28-4.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=468",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Prelude: Op. 28, No. 4 ('Suffocation') Op. 28"
+ },
+ {
+  "id": "chopin-preludio-20",
+  "titulo": "Prelúdio op. 28 nº 20 em Dó menor",
+  "autor": "Frédéric Chopin",
+  "nivel": "médio",
+  "midi": "https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-20/Chop-28-20.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=472",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Prelude: Op. 28, No. 20 Op. 28"
+ },
+ {
+  "id": "chopin-gota-dagua",
+  "titulo": "Prelúdio \"Gota d'Água\" op. 28 nº 15",
+  "autor": "Frédéric Chopin",
+  "nivel": "difícil",
+  "midi": "https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-15/Chop-28-15.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=471",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Prelude: Op. 28, No. 15 Op. 28"
+ },
+ {
+  "id": "chopin-valsa-do-minuto",
+  "titulo": "Valsa do Minuto op. 64 nº 1",
+  "autor": "Frédéric Chopin",
+  "nivel": "difícil",
+  "midi": "https://www.mutopiaproject.org/ftp/ChopinFF/O64/chopin_valse_op64_no1/chopin_valse_op64_no1.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=483",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Valse Op. 64, No. 1 ('Minute Waltz') Op. 64"
+ },
+ {
+  "id": "chopin-fantaisie-impromptu",
+  "titulo": "Fantaisie-Impromptu op. 66",
+  "autor": "Frédéric Chopin",
+  "nivel": "difícil",
+  "midi": "https://www.mutopiaproject.org/ftp/ChopinFF/O66/chopin_fantaisie-impromptu/chopin_fantaisie-impromptu.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1693",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Fantaisie-Impromptu Op. 66"
+ },
+ {
+  "id": "tchaikovsky-oracao-da-manha",
+  "titulo": "Oração da Manhã (Álbum para a Juventude)",
+  "autor": "Piotr Ilitch Tchaikovsky",
+  "nivel": "fácil",
+  "midi": "https://www.mutopiaproject.org/ftp/TchaikovskyPI/O39/01MorningPrayer/01MorningPrayer.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2032",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Morning Prayer Op. 39, No. 1"
+ },
+ {
+  "id": "tchaikovsky-danca-napolitana",
+  "titulo": "Dança Napolitana (O Lago dos Cisnes)",
+  "autor": "Piotr Ilitch Tchaikovsky",
+  "nivel": "médio",
+  "midi": "https://www.mutopiaproject.org/ftp/TchaikovskyPI/dansenapolitaine/dansenapolitaine.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=896",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Napolitan Dance (Swan Lake)"
+ },
+ {
+  "id": "satie-gymnopedie-1",
+  "titulo": "Gymnopédie nº 1",
+  "autor": "Erik Satie",
+  "nivel": "fácil",
+  "midi": "https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_1/gymnopedie_1.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=37",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Gymnopédie No. 1"
+ },
+ {
+  "id": "debussy-arabesque-1",
+  "titulo": "Arabesque nº 1",
+  "autor": "Claude Debussy",
+  "nivel": "difícil",
+  "midi": "https://www.mutopiaproject.org/ftp/DebussyC/L66/debussy_Arabesque_1/debussy_Arabesque_1.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1777",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Première Arabesque L66 No.1"
+ },
+ {
+  "id": "debussy-clair-de-lune",
+  "titulo": "Clair de Lune",
+  "autor": "Claude Debussy",
+  "nivel": "difícil",
+  "midi": "https://www.mutopiaproject.org/ftp/DebussyC/L75/debussy_Ste_Bergamesq_Clair/debussy_Ste_Bergamesq_Clair.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1778",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Suite Bergamasque: Clair de Lune L75"
+ },
+ {
+  "id": "schubert-momento-musical-3",
+  "titulo": "Momento Musical nº 3",
+  "autor": "Franz Schubert",
+  "nivel": "médio",
+  "midi": "https://www.mutopiaproject.org/ftp/SchubertF/D780/MomentsNo3/MomentsNo3.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1023",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Moments Musicaux No. 3 in F Minor D.780 (Op. 94, No. 3)"
+ },
+ {
+  "id": "burgmuller-arabesque",
+  "titulo": "Arabesque op. 100 nº 2",
+  "autor": "Friedrich Burgmüller",
+  "nivel": "fácil",
+  "midi": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-02/25EF-02.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=203",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "l'Arabesque Opus 100."
+ },
+ {
+  "id": "brahms-valsa-15",
+  "titulo": "Valsa op. 39 nº 15",
+  "autor": "Johannes Brahms",
+  "nivel": "médio",
+  "midi": "https://www.mutopiaproject.org/ftp/BrahmsJ/O39/waltz-op39-15/waltz-op39-15.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=794",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Waltz No. 15 Op. 39"
+ },
+ {
+  "id": "joplin-the-entertainer",
+  "titulo": "The Entertainer",
+  "autor": "Scott Joplin",
+  "nivel": "difícil",
+  "midi": "https://www.mutopiaproject.org/ftp/JoplinS/entertainer/entertainer.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=263",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "The Entertainer"
+ },
+ {
+  "id": "joplin-maple-leaf-rag",
+  "titulo": "Maple Leaf Rag",
+  "autor": "Scott Joplin",
+  "nivel": "difícil",
+  "midi": "https://www.mutopiaproject.org/ftp/JoplinS/maple/maple.mid",
+  "fonte": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=23",
+  "licenca": "Domínio público (edição do Mutopia Project)",
+  "original": "Maple Leaf Rag"
+ }
+]

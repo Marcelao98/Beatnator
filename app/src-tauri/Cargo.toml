@@ -1,0 +1,15 @@
+[package]
+name = "beatnator"
+version = "0.1.0"
+description = "Beatnator — o palco da Lied: tocar, aprender e criar música"
+edition = "2021"
+
+[lib]
+name = "beatnator_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }

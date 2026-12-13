@@ -1,0 +1,10 @@
+# o motor (sinte.py, pista.py)
+numpy
+scipy
+soundfile
+# só para preparar gravações e para voz sintetizada (motor/preparar_gravacao.py, voz.py, fala.py)
+# librosa
+# demucs
+# onnxruntime
+# pyyaml
+# kokoro-onnx

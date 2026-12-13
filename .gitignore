@@ -1,0 +1,22 @@
+__pycache__/
+# Nada de música neste repositório: nem áudio, nem vídeo, nem partitura, nem dado extraído de gravação
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.mid
+*.pdf
+*.mp4
+*.db
+/musicas/*/dados/
+/musicas/*/video/
+/saida/
+# bancos de voz DiffSinger: baixados, não redistribuir
+/vozes/
+# imagens só as do app e as do README
+*.png
+*.jpg
+*.webp
+!/app/public/*.webp
+!/app/src-tauri/icons/*.png
+!/docs/*.png

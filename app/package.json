@@ -1,0 +1,38 @@
+{
+  "name": "beatnator",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p . && vite build",
+    "typecheck": "tsc -p .",
+    "estante": "node --experimental-strip-types --disable-warning=ExperimentalWarning estante/semear.ts",
+    "tauri": "tauri",
+    "app": "node --disable-warning=ExperimentalWarning servidor/servidor.mjs",
+    "app:build": "tauri build --no-bundle"
+  },
+  "dependencies": {
+    "@benjamim/core": "file:../../Benjamim/.packs/benjamim-core-0.1.0.tgz",
+    "@benjamim/ui": "file:../../Benjamim/.packs/benjamim-ui-0.1.0.tgz",
+    "@fontsource-variable/outfit": "^5.3.1",
+    "@fontsource/cinzel": "^5.3.1",
+    "opensheetmusicdisplay": "^3.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "@benjamim/core": "file:../../Benjamim/.packs/benjamim-core-0.1.0.tgz"
+    }
+  }
+}
