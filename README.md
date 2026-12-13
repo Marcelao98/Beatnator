@@ -39,7 +39,9 @@ São **16 instrumentos de tela** (teclado, órgão, pads, bateria, braço de vio
 sanfona, sopro, arco, voz, pad XY, grade de luzes e toca-discos) e **35 timbres**. Quase tudo é sintetizado na hora, e
 dá para gravar um som no microfone e tocá-lo como instrumento.
 
-![A aba Criar: acordes por clima e melodia em piano roll](docs/criar.png)
+| Aprender | Criar |
+|---|---|
+| ![Aprender: a Lied ensina as sete notas, com a próxima tecla acesa](docs/aprender.png) | ![Criar: acordes por clima e melodia em piano roll](docs/criar.png) |
 
 ### Rodar
 

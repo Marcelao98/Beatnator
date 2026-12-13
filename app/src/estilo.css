@@ -74,6 +74,7 @@ input[type='range'] { accent-color: var(--destaque); width: 110px; }
 .tecla.acesa { background: linear-gradient(#fff, var(--cor)) !important; box-shadow: 0 0 26px var(--cor), inset 0 -4px 0 #0003 !important; }
 .tecla.apertada { background: linear-gradient(#fff4dc, var(--ambar)) !important; box-shadow: 0 0 26px var(--ambar), inset 0 -2px 0 #0003 !important; transform: translateY(3px); }
 .tecla.alvo { background: linear-gradient(#fff4dc, var(--ambar)) !important; box-shadow: 0 0 30px var(--ambar) !important; animation: pisca 1s infinite; z-index: 3; }
+.tecla.branca.alvo { z-index: 1; }      /* a branca acesa fica por baixo das pretas */
 .tecla.feita { background: linear-gradient(#e8fbff, var(--ciano)) !important; animation: none; }
 @keyframes pisca { 50% { filter: brightness(1.25); } }
 
@@ -250,6 +251,7 @@ main section { background: var(--painel); border: 1px solid var(--borda); border
 
 /* ---- o trilho de instrumentos (ícones que abrem com os nomes, como o menu lateral do KOFstation) e o menu do botão direito */
 .palco { grid-template-columns: minmax(230px, 24vw) 56px 1fr; column-gap: 10px; }
+@media (min-width: 901px) { .palco.aulas { grid-template-columns: minmax(230px, 24vw) 1fr; } }      /* as aulas não têm o trilho: só a Lied e o piano */
 .trilho { position: relative; width: 56px; z-index: 6; }
 .trilho-itens { position: absolute; inset: 0 auto 0 0; width: 56px; overflow: hidden auto; scrollbar-width: none; display: flex; flex-direction: column; gap: 2px; padding: 6px 6px; border-radius: 16px; background: #0c1230f2; border: 1px solid var(--borda); transition: width .14s ease, box-shadow .14s; }
 .trilho:hover .trilho-itens, .trilho:focus-within .trilho-itens { width: 214px; box-shadow: 0 12px 40px #000d, 0 0 0 1px #5fe0ff33; }
